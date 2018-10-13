@@ -1,8 +1,8 @@
 # PianoTutor Wiki
 
 Tutorials on how to build and use the PianoTutor system
-* [MuseScore+Arduino+LEDs Tutorial](https://www.linkedin.com/pulse/musescorearduinoleds-tutorial-tommaso-cucinotta/)
-* [Arduino + LEDs + MIDI Keyboard + MuseScore = Piano Tutor](https://www.hackster.io/tcucinotta/arduino-leds-midi-keyboard-musescore-piano-tutor-9080fe)
+* [LinkedIn: MuseScore+Arduino+LEDs Tutorial](https://www.linkedin.com/pulse/musescorearduinoleds-tutorial-tommaso-cucinotta/)
+* [Hackster.io: Arduino + LEDs + MIDI Keyboard + MuseScore = Piano Tutor](https://www.hackster.io/tcucinotta/arduino-leds-midi-keyboard-musescore-piano-tutor-9080fe)
 
 YouTube videos
 * [MuseScore+Arduino+LEDs Hack](https://www.youtube.com/watch?v=qSFTzFyzGeY)
