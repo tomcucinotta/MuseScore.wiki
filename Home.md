@@ -10,6 +10,8 @@ YouTube videos
 * [MuseScore+Arduino+LEDs Hack](https://www.youtube.com/watch?v=qSFTzFyzGeY)
 * [MuseScore Piano Tutor with Arduino Patch](https://www.youtube.com/watch?v=5C0BWGxvRzE)
 * [MuseScore+Arduino+LEDs to learn Amelie's soundtrack](https://www.youtube.com/watch?v=2_i3mNE-hhI)
+* [PianoTutor with AutoSync (MuseScore+Arduino+LEDs)](https://www.youtube.com/watch?v=yf6i1Ge0ggo)
+* [PianoTutor+AutoSync = SmartScore](https://www.youtube.com/watch?v=9DF74oiSjIk)
 
 Related
 * [LED Guided Piano Playing](https://www.youtube.com/watch?v=YC_lJPqYajg)
