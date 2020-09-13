@@ -20,3 +20,5 @@ Related
 * [LED Visualizer for Piano](https://www.youtube.com/watch?v=TacU01WWT68)
 * [Piano Professor](https://www.youtube.com/watch?v=zc1zbwheyE0)
 * [Arduino MIDI Keyboard Rainbow](https://www.youtube.com/watch?v=hkHrw6GE_9o)
+* [Learn to Play the Piano with the Help of a Raspberry Pi and NeoPixels](https://www.hackster.io/news/learn-to-play-the-piano-with-the-help-of-a-raspberry-pi-and-neopixels-84315787d308)
+* [Synthesia - A fun way to learn how to play the piano](https://synthesiagame.com/)
