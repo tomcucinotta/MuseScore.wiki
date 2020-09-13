@@ -12,6 +12,7 @@ YouTube videos
 * [MuseScore+Arduino+LEDs to learn Amelie's soundtrack](https://www.youtube.com/watch?v=2_i3mNE-hhI)
 * [PianoTutor with AutoSync (MuseScore+Arduino+LEDs)](https://www.youtube.com/watch?v=yf6i1Ge0ggo)
 * [PianoTutor+AutoSync = SmartScore](https://www.youtube.com/watch?v=9DF74oiSjIk)
+* [Piano Tutor on a RaspBerry Pi 4b](https://www.youtube.com/watch?v=0sjs0_cpBMc)
 
 Related
 * [LED Guided Piano Playing](https://www.youtube.com/watch?v=YC_lJPqYajg)
